@@ -41,6 +41,8 @@
 
 # Project files
 build/*
+compile_commands.json
+.cache/
 .idea/*
 cmake-build-debug/*
 cmake-build-debug-coverage/*

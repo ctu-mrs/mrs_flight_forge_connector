@@ -5,6 +5,9 @@ cmake_minimum_required(VERSION 3.15)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED True)
 
+# compile_commands.json in build/ for clangd / IDE tooling
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
 set(LIBRARY_NAME flight_forge_connector)
 project(${LIBRARY_NAME} VERSION 1.0)
 

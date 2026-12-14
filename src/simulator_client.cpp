@@ -173,7 +173,7 @@ Expected<DaytimeInfo> SimulatorClient::GetDaytime() {
   if (!body) {
     return status;
   }
-  return DaytimeInfo{body->hour(), body->animated(), body->sky() ? body->sky()->str() : std::string()};
+  return DaytimeInfo{body->hour(), body->animated(), body->sky() ? body->sky()->str() : std::string(), body->weather()};
 }
 
 Status SimulatorClient::SetGraphicsSettings(const wire::GraphicsQuality quality) {

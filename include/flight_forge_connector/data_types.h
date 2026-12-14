@@ -294,7 +294,8 @@ struct DaytimeInfo
 {
   double      hour     = 0.0;  // since midnight, NaN on a world lit by its own lights until SetDaytime
   bool        animated = false;
-  std::string sky;  // ultra_dynamic_sky, sun_sky or lights
+  std::string   sky;  // ultra_dynamic_sky, sun_sky or lights
+  wire::Weather weather = wire::Weather::SUNNY;  // the last SetWeather
 };
 
 struct WorldInfo
